@@ -92,6 +92,7 @@ Per kata: `name, series, englishMeaning, organizationVariant, status, sources[],
 | Taikyoku Sono Ichi | 20 counts, unverified | Jaap Kooman, Osu Dachi, Aranami Dojo (World So-Kyokushin), Galaz Dojo |
 | Taikyoku Sono Ni | 20 counts, unverified | Jaap Kooman, Wikipedia (rule only) |
 | Pinan Sono Ichi | 20 counts, unverified | Jaap Kooman, Technique Karate (IKO 2020) |
+| Naihanchi / Tekki (Naifanchin Shodan) | 36 counts, unverified, Kyokushin-kan version | Jaap Kooman only (single source) |
 | All others | needs source | videos seeded where available |
 
 Video transcripts were tried first. YouTube's caption endpoint returned empty or rate-limited responses (HTTP 429) to scripted requests, so the v0.1 content comes from written sources only. Black Belt Wiki states its text may not be copied, so it was not used as a source.

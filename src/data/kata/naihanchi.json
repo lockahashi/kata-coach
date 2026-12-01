@@ -1,21 +1,726 @@
 {
   "status": "unverified",
-  "sources": [],
-  "variants": [],
-  "videos": [
+  "sources": [
     {
-      "title": "Naihanchi / Tekki",
-      "url": "https://www.youtube.com/watch?v=xT-JeOkBcB8",
-      "organization": "Kyokushin Ryu",
-      "note": ""
+      "id": "jk-naifanchin",
+      "title": "Jaap Kooman: Naifanchin (Kyokushin kata notes)",
+      "url": "https://www.jaapkooman.nl/karate/kata/naifanchin.html",
+      "organization": "Kyokushin-kan (as stated by the page)",
+      "note": "Only count-by-count source found. Its Nidan and Sandan tables look incomplete, so only Shodan is used."
     }
   ],
-  "moves": [],
+  "variants": [
+    {
+      "counts": [],
+      "description": "Only one count-by-count written source was found, so nothing could be cross-checked. Treat every count as a draft until your sensei confirms it.",
+      "organization": "Kyokushin-kan",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "counts": [
+        1
+      ],
+      "description": "The source does not say which way the first cross-step travels. The app shows it moving right, because counts 7 and 24 mirror it (left and right) in the source.",
+      "organization": "Kyokushin-kan",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "counts": [
+        10,
+        18,
+        27,
+        35
+      ],
+      "description": "The source places four kiai. Shotokan-style Tekki Shodan, which some Kyokushin groups teach as Tekki Sono Ichi, usually has fewer, so your organization may differ.",
+      "organization": "Kyokushin-kan vs Tekki-teaching groups",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "counts": [],
+      "description": "Other Kyokushin-derived groups teach this kata as Tekki Sono Ichi, close to the Shotokan form. No count-by-count source for that version has been compiled yet. The second video shows it.",
+      "organization": "e.g. Kyokushin Karate England (per video title)",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "title": "Naifanchin Shodan, front and back views",
+      "url": "https://www.youtube.com/watch?v=9ftqsIt7hMo",
+      "organization": "Kyokushin-kan branch dojo (per channel name)",
+      "note": "Same version as the move list. Split screen shows front and back."
+    },
+    {
+      "title": "Kyokushin Karate: Tekki Sono Ichi",
+      "url": "https://www.youtube.com/watch?v=_5w-JLSsLU8",
+      "organization": "Kyokushin Karate England (per channel name)",
+      "note": "Tekki version, for comparison. The move list does not follow this one."
+    }
+  ],
+  "moves": [
+    {
+      "count": 1,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "left cross-step, left foot in front of right",
+        "jp": "hidari mae kosa ashi"
+      },
+      "technique": {
+        "en": "sink low, hands forward",
+        "jp": ""
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Glance left, then right, before stepping. The source does not name the direction of travel; to the right is inferred from the mirrored cross-steps at counts 7 and 24.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 2,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "right back-hand block",
+        "jp": "migi haishu uke"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Big step out with the right foot.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 3,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "left middle elbow strike into the right palm",
+        "jp": "hidari chudan hiji ate"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 4,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "fists chambered at the right hip, left on top",
+        "jp": "migi koshi no kamae"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 5,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "left low block",
+        "jp": "hidari gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 6,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "right middle hook punch",
+        "jp": "migi chudan kagi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 7,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "right cross-step to the left, right foot in front",
+        "jp": "migi mae kosa ashi"
+      },
+      "technique": {
+        "en": "step across",
+        "jp": ""
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 8,
+      "facing": "front",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "stamp down, right inside forearm block",
+        "jp": "fumikomi, migi uchi ude uke"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Lift the left knee and stamp into horse stance as you block.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 9,
+      "facing": "front",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "right low block with left high sweeping block",
+        "jp": "migi gedan barai, hidari jodan nagashi uke"
+      },
+      "side": "both",
+      "kiai": false,
+      "note": "Both blocks at the same time.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 10,
+      "facing": "front",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "left back-fist strike to the face",
+        "jp": "hidari uraken ganmen uchi"
+      },
+      "side": "left",
+      "kiai": true,
+      "note": "Left elbow rests on the back of the right fist.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 11,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "turn the head to the left",
+        "jp": ""
+      },
+      "side": "none",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 12,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "left leg lifted",
+        "jp": "hidari nami gaeshi"
+      },
+      "technique": {
+        "en": "left returning-wave sweep",
+        "jp": "nami gaeshi"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 13,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "land, left middle inside forearm block",
+        "jp": "hidari chudan uchi ude uke"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Supporting fist under the blocking elbow.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 14,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "turn the head to the right",
+        "jp": ""
+      },
+      "side": "none",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 15,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "right leg lifted",
+        "jp": "migi nami gaeshi"
+      },
+      "technique": {
+        "en": "right returning-wave sweep",
+        "jp": "nami gaeshi"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 16,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "land, right middle outside forearm block",
+        "jp": "migi chudan soto ude uke"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Supporting fist under the blocking elbow.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 17,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "fists chambered at the right hip, left on top",
+        "jp": "migi koshi no kamae"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 18,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "double punch to the left: left straight, right hook",
+        "jp": "morote tsuki"
+      },
+      "side": "both",
+      "kiai": true,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 19,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "left hand circles into a back-hand block",
+        "jp": "hidari haishu uke"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Large circular movement of the left hand.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 20,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "right middle elbow strike into the left palm",
+        "jp": "migi chudan hiji ate"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 21,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "fists chambered at the left hip, right on top",
+        "jp": "hidari koshi no kamae"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 22,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "right low block",
+        "jp": "migi gedan barai"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 23,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "left middle hook punch",
+        "jp": "hidari chudan kagi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 24,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "left cross-step to the right, left foot in front",
+        "jp": "hidari mae kosa ashi"
+      },
+      "technique": {
+        "en": "step across",
+        "jp": ""
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 25,
+      "facing": "front",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "stamp down, left inside forearm block",
+        "jp": "fumikomi, hidari uchi ude uke"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Lift the right knee and stamp into horse stance as you block.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 26,
+      "facing": "front",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "left low block with right high sweeping block",
+        "jp": "hidari gedan barai, migi jodan nagashi uke"
+      },
+      "side": "both",
+      "kiai": false,
+      "note": "Both blocks at the same time.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 27,
+      "facing": "front",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "right back-fist strike to the face",
+        "jp": "migi uraken ganmen uchi"
+      },
+      "side": "right",
+      "kiai": true,
+      "note": "Right elbow rests on the back of the left fist.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 28,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "turn the head to the right",
+        "jp": ""
+      },
+      "side": "none",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 29,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "right leg lifted",
+        "jp": "migi nami gaeshi"
+      },
+      "technique": {
+        "en": "right returning-wave sweep",
+        "jp": "nami gaeshi"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 30,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "land, right middle inside forearm block",
+        "jp": "migi chudan uchi ude uke"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Supporting fist under the blocking elbow.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 31,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "turn the head to the left",
+        "jp": ""
+      },
+      "side": "none",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 32,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "left leg lifted",
+        "jp": "hidari nami gaeshi"
+      },
+      "technique": {
+        "en": "left returning-wave sweep",
+        "jp": "nami gaeshi"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 33,
+      "facing": "front, looking left",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "land, left middle outside forearm block",
+        "jp": "hidari chudan soto ude uke"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Supporting fist under the blocking elbow.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 34,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "fists chambered at the left hip, right on top",
+        "jp": "hidari koshi no kamae"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 35,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "horse stance",
+        "jp": "kiba dachi"
+      },
+      "technique": {
+        "en": "double punch to the right: right straight, left hook",
+        "jp": "morote tsuki"
+      },
+      "side": "both",
+      "kiai": true,
+      "note": "",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    },
+    {
+      "count": 36,
+      "facing": "front, looking right",
+      "stance": {
+        "en": "closed stance",
+        "jp": "heisoku dachi"
+      },
+      "technique": {
+        "en": "draw the right foot in, both fists at the hips",
+        "jp": ""
+      },
+      "side": "none",
+      "kiai": false,
+      "note": "Still looking right. The source numbers this return as count 36.",
+      "sourceIds": [
+        "jk-naifanchin"
+      ]
+    }
+  ],
   "id": "naihanchi",
-  "name": "Naihanchi / Tekki",
+  "name": "Naihanchi / Tekki (Naifanchin Shodan)",
   "series": "Organization-specific",
   "order": 400,
-  "organizationVariant": "Organization-specific: taught in some Kyokushin-derived organizations (e.g. Kyokushin Ryu), not part of the standard Kyokushin kata list.",
-  "needsSource": true,
-  "organizationSpecific": true
+  "organizationVariant": "Kyokushin-kan version (Naifanchin Shodan), reintroduced by Kancho Hatsuo Royama and taught at black-belt level. Organization-specific: not part of the standard Kyokushin kata list.",
+  "organizationSpecific": true,
+  "englishMeaning": "Internal divided conflict (one suggested reading; the source calls the meaning uncertain)",
+  "readyPosition": "Start in natural stance (fudo dachi). On the kata name, bring the right foot in to closed stance (heisoku dachi) with the right open hand over the left, and bow. This kata starts from closed stance rather than the usual yoi.",
+  "closing": "Naore: stay in closed stance with fists at the hips, then stretch the arms, look to the front, and return to natural stance (fudo dachi)."
 }
