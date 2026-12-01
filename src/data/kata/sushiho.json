@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Sushiho",
+      "url": "https://www.youtube.com/watch?v=MIGZBIDDSwQ",
+      "organization": "Not checked yet",
+      "note": ""
+    }
+  ],
+  "moves": [],
+  "id": "sushiho",
+  "name": "Sushiho",
+  "series": "Advanced kata",
+  "order": 310,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

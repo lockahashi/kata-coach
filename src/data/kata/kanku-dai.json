@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Kanku",
+      "url": "https://www.youtube.com/watch?v=Uo7KRWFhh34",
+      "organization": "Not checked yet",
+      "note": ""
+    }
+  ],
+  "moves": [],
+  "id": "kanku-dai",
+  "name": "Kanku (Dai)",
+  "series": "Advanced kata",
+  "order": 270,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

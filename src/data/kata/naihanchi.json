@@ -1,0 +1,21 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Naihanchi / Tekki",
+      "url": "https://www.youtube.com/watch?v=xT-JeOkBcB8",
+      "organization": "Kyokushin Ryu",
+      "note": ""
+    }
+  ],
+  "moves": [],
+  "id": "naihanchi",
+  "name": "Naihanchi / Tekki",
+  "series": "Organization-specific",
+  "order": 400,
+  "organizationVariant": "Organization-specific: taught in some Kyokushin-derived organizations (e.g. Kyokushin Ryu), not part of the standard Kyokushin kata list.",
+  "needsSource": true,
+  "organizationSpecific": true
+}

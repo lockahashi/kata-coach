@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Gekisai Sho tutorial",
+      "url": "https://www.youtube.com/watch?v=2adzKBcqkqo",
+      "organization": "Not checked yet",
+      "note": "Timestamped tutorial; timestamps not yet entered."
+    }
+  ],
+  "moves": [],
+  "id": "gekisai-sho",
+  "name": "Gekisai Sho",
+  "series": "Advanced kata",
+  "order": 220,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

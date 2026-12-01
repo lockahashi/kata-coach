@@ -1,0 +1,26 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Tsuki no Kata",
+      "url": "https://www.youtube.com/watch?v=lSNdFFQOWCg",
+      "organization": "Not checked yet",
+      "note": ""
+    },
+    {
+      "title": "Tsuki no Kata (counted)",
+      "url": "https://www.youtube.com/watch?v=U2eL3ggRcUQ",
+      "organization": "Not checked yet",
+      "note": "Counted version."
+    }
+  ],
+  "moves": [],
+  "id": "tsuki-no-kata",
+  "name": "Tsuki no Kata",
+  "series": "Advanced kata",
+  "order": 240,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

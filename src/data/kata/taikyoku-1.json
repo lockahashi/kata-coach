@@ -1,0 +1,507 @@
+{
+  "status": "unverified",
+  "sources": [
+    {
+      "id": "jk-taikyoku",
+      "title": "Jaap Kooman: Taikyoku (Kyokushin kata notes)",
+      "url": "https://jaapkooman.nl/karate/kata/taikyoku.html",
+      "organization": "Kyokushin (no federation named)",
+      "note": "Turn angles and kiai for Sono Ichi, Ni and San."
+    },
+    {
+      "id": "osudachi-t1",
+      "title": "Osu Dachi: Taikyoku Sono Ichi",
+      "url": "https://osudachi.com/techniques/katas/taikyoku-sono-ichi/",
+      "organization": "Kyokushin (no federation named)",
+      "note": "Numbers 22 steps (yoi and naore included); same 20 movements."
+    },
+    {
+      "id": "aranami-t1",
+      "title": "Aranami Dojo: Taikyoku Sono Ichi",
+      "url": "https://www.aranami-dojo.com/kata/taikyoku-ichi",
+      "organization": "Dojo is a member of World So-Kyokushin"
+    },
+    {
+      "id": "galaz-t1",
+      "title": "Galaz Dojo: Taikyoku sono ichi",
+      "url": "https://galaz.online/en/technical_library/kata/taikyoku/taikyoku-sono-ichi/",
+      "organization": "Kyokushin dojo standard (no federation named)"
+    },
+    {
+      "id": "wiki-taikyoku",
+      "title": "Wikipedia: Taikyoku (Kyokushin section)",
+      "url": "https://en.wikipedia.org/wiki/Taikyoku",
+      "organization": "General reference",
+      "note": "Summary only: low block on every turn; Sono Ni = Sono Ichi with upper-level punches."
+    }
+  ],
+  "variants": [
+    {
+      "counts": [],
+      "description": "Ready position: some dojos take yoi in parallel stance (heiko dachi), others in natural stance (fudo dachi). Osu Dachi notes that dojos differ; Aranami Dojo begins and ends in fudo dachi.",
+      "organization": "Varies by dojo",
+      "sourceIds": [
+        "jk-taikyoku",
+        "galaz-t1",
+        "osudachi-t1",
+        "aranami-t1"
+      ]
+    },
+    {
+      "counts": [
+        9,
+        17
+      ],
+      "description": "Aranami Dojo describes these as a 90° turn to the left rather than the long (about 270°) turn the other sources give, which would leave you facing the opposite side. The app follows the majority (long turn).",
+      "organization": "World So-Kyokushin member dojo",
+      "sourceIds": [
+        "aranami-t1"
+      ]
+    },
+    {
+      "counts": [],
+      "description": "Closing: Osu Dachi draws the left foot back into closed stance (musubi dachi) before opening to natural stance; Aranami Dojo simply returns to the ready stance.",
+      "organization": "Varies by dojo",
+      "sourceIds": [
+        "osudachi-t1",
+        "aranami-t1"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "title": "Kyokushinkai kan Kata: Taikyoku Sono Ichi, Ni, San",
+      "url": "https://www.youtube.com/watch?v=-hFlxZMaKVs",
+      "organization": "Kyokushinkaikan (per video title)",
+      "note": "All three Taikyoku kata in one video."
+    }
+  ],
+  "moves": [
+    {
+      "count": 1,
+      "facing": "left",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Turn 90° to the left.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 2,
+      "facing": "left",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 3,
+      "facing": "right",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Turn 180° to the right.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 4,
+      "facing": "right",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 5,
+      "facing": "front",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Turn 90° to the left, to the front.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 6,
+      "facing": "front",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "First of three steps forward.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 7,
+      "facing": "front",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 8,
+      "facing": "front",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": true,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 9,
+      "facing": "right",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Long turn (about 270°) to the left. (Aranami Dojo differs here; see \"Where sources differ\".)",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 10,
+      "facing": "right",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 11,
+      "facing": "left",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Turn 180° to the right.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 12,
+      "facing": "left",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 13,
+      "facing": "back",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Turn 90° to the left, toward the back.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 14,
+      "facing": "back",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "First of three steps forward.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 15,
+      "facing": "back",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 16,
+      "facing": "back",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": true,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 17,
+      "facing": "left",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Long turn (about 270°) to the left. (Aranami Dojo differs here; see \"Where sources differ\".)",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 18,
+      "facing": "left",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 19,
+      "facing": "right",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Turn 180° to the right.",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    },
+    {
+      "count": 20,
+      "facing": "right",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-taikyoku",
+        "osudachi-t1",
+        "aranami-t1",
+        "galaz-t1"
+      ]
+    }
+  ],
+  "id": "taikyoku-1",
+  "name": "Taikyoku Sono Ichi",
+  "series": "Taikyoku",
+  "order": 10,
+  "englishMeaning": "Grand ultimate (Taikyoku), first (Sono Ichi)",
+  "organizationVariant": "Common Kyokushin version (four dojo sources agree on all 20 counts except the turns at 9 and 17).",
+  "readyPosition": "Start in natural stance (fudo dachi). On \"yoi\", bring the arms slowly into the ready position, ending in parallel stance (heiko dachi).",
+  "closing": "Naore: turn 90° to the left back to the front, drawing the left foot in, and return to natural stance (fudo dachi)."
+}

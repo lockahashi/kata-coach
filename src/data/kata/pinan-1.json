@@ -1,0 +1,450 @@
+{
+  "status": "unverified",
+  "sources": [
+    {
+      "id": "jk-pinan",
+      "title": "Jaap Kooman: Pinan (Kyokushin kata notes)",
+      "url": "https://jaapkooman.nl/karate/kata/pinan.html",
+      "organization": "Kyokushin (no federation named)"
+    },
+    {
+      "id": "tk-pinan1",
+      "title": "Technique Karate: Pinan Sono Ichi, full breakdown (French)",
+      "url": "https://www.technique-karate.com/pinan-sono-ichi.htm",
+      "organization": "IKO, per the 2020 technical reform (as stated by the page)"
+    }
+  ],
+  "variants": [
+    {
+      "counts": [
+        3
+      ],
+      "description": "Jaap Kooman lists a right low block followed by a hammer-fist strike to the temple in cat stance. Technique Karate (IKO) lists the cat stance and hammer-fist strike but does not name a separate low block.",
+      "organization": "Kyokushin (Jaap Kooman) vs IKO (Technique Karate)",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "counts": [],
+      "description": "The ready and closing movements come from Jaap Kooman only; Technique Karate does not describe them.",
+      "organization": "Kyokushin (no federation named)",
+      "sourceIds": [
+        "jk-pinan"
+      ]
+    },
+    {
+      "counts": [],
+      "description": "Numbering differs between styles: Kyokushin Pinan Sono Ichi corresponds to Pinan Nidan in Shito-ryu and Wado-ryu (Heian Shodan in Shotokan).",
+      "organization": "Cross-style note",
+      "sourceIds": [
+        "tk-pinan1"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "title": "Kyokushinkai kan Kata: Pinan Sono 1 to 5",
+      "url": "https://www.youtube.com/watch?v=kZqk8hBfWX8",
+      "organization": "Kyokushinkaikan (per video title)",
+      "note": "All five Pinan kata in one video."
+    },
+    {
+      "title": "Kyokushin Kata Explanation: Pinan Sono Ichi",
+      "url": "https://www.youtube.com/watch?v=mIh5lH78uGU",
+      "organization": "Not stated",
+      "note": "Explanation (Japanese narration)."
+    }
+  ],
+  "moves": [
+    {
+      "count": 1,
+      "facing": "left",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Turn 90° to the left.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 2,
+      "facing": "left",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 3,
+      "facing": "right",
+      "stance": {
+        "en": "right front stance, then right cat stance",
+        "jp": "migi zenkutsu dachi, migi neko ashi dachi"
+      },
+      "technique": {
+        "en": "low block, then hammer-fist strike to the temple",
+        "jp": "gedan barai, tettsui komekami uchi"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Turn 180° to the right and block, then draw back into cat stance for the hammer-fist strike. Sources differ on whether the low block is a separate technique; see \"Where sources differ\".",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 4,
+      "facing": "right",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 5,
+      "facing": "front",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Turn 90° to the left, to the front.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 6,
+      "facing": "front",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "rising upper block",
+        "jp": "jodan uke"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "First of three steps forward.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 7,
+      "facing": "front",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "rising upper block",
+        "jp": "jodan uke"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 8,
+      "facing": "front",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "rising upper block",
+        "jp": "jodan uke"
+      },
+      "side": "right",
+      "kiai": true,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 9,
+      "facing": "right",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Long turn (about 270°) to the left.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 10,
+      "facing": "right",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 11,
+      "facing": "left",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Turn 180° to the right.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 12,
+      "facing": "left",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 13,
+      "facing": "back",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "low block",
+        "jp": "gedan barai"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Turn 90° to the left, toward the back.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 14,
+      "facing": "back",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "First of three steps forward.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 15,
+      "facing": "back",
+      "stance": {
+        "en": "left front stance",
+        "jp": "hidari zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 16,
+      "facing": "back",
+      "stance": {
+        "en": "right front stance",
+        "jp": "migi zenkutsu dachi"
+      },
+      "technique": {
+        "en": "middle lunge punch",
+        "jp": "chudan oi tsuki"
+      },
+      "side": "right",
+      "kiai": true,
+      "note": "",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 17,
+      "facing": "left",
+      "stance": {
+        "en": "left back stance",
+        "jp": "hidari kokutsu dachi"
+      },
+      "technique": {
+        "en": "circular knife-hand block",
+        "jp": "shuto mawashi uke"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Turn to the left side.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 18,
+      "facing": "front-left",
+      "stance": {
+        "en": "right back stance",
+        "jp": "migi kokutsu dachi"
+      },
+      "technique": {
+        "en": "circular knife-hand block",
+        "jp": "shuto mawashi uke"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Step forward on the 45° diagonal.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 19,
+      "facing": "right",
+      "stance": {
+        "en": "right back stance",
+        "jp": "migi kokutsu dachi"
+      },
+      "technique": {
+        "en": "circular knife-hand block",
+        "jp": "shuto mawashi uke"
+      },
+      "side": "right",
+      "kiai": false,
+      "note": "Slide the right foot across and turn about 135° to the right.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    },
+    {
+      "count": 20,
+      "facing": "front-right",
+      "stance": {
+        "en": "left back stance",
+        "jp": "hidari kokutsu dachi"
+      },
+      "technique": {
+        "en": "circular knife-hand block",
+        "jp": "shuto mawashi uke"
+      },
+      "side": "left",
+      "kiai": false,
+      "note": "Step forward on the 45° diagonal.",
+      "sourceIds": [
+        "jk-pinan",
+        "tk-pinan1"
+      ]
+    }
+  ],
+  "id": "pinan-1",
+  "name": "Pinan Sono Ichi",
+  "series": "Pinan",
+  "order": 110,
+  "englishMeaning": "Peace and relaxation (Pinan, from \"hei\" peace and \"an\" relax), first",
+  "organizationVariant": "IKO-style version (Technique Karate states IKO 2020; Jaap Kooman gives the same sequence). Other organizations may differ.",
+  "readyPosition": "Start in natural stance (fudo dachi). On \"yoi\", bring the arms slowly into the ready position, ending in parallel stance (heiko dachi).",
+  "closing": "Naore: turn 45° to the left back to the front, drawing the left foot in, and return to natural stance (fudo dachi)."
+}

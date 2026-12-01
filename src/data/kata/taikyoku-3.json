@@ -1,0 +1,21 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Kyokushinkai kan Kata: Taikyoku Sono Ichi, Ni, San",
+      "url": "https://www.youtube.com/watch?v=-hFlxZMaKVs",
+      "organization": "Kyokushinkaikan (per video title)",
+      "note": "All three Taikyoku kata in one video."
+    }
+  ],
+  "moves": [],
+  "id": "taikyoku-3",
+  "name": "Taikyoku Sono San",
+  "series": "Taikyoku",
+  "order": 30,
+  "englishMeaning": "Grand ultimate (Taikyoku), third (Sono San)",
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

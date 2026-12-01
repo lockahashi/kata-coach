@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Kyokushinkai kan Kata: Pinan Sono 1 to 5",
+      "url": "https://www.youtube.com/watch?v=kZqk8hBfWX8",
+      "organization": "Kyokushinkaikan (per video title)",
+      "note": "All five Pinan kata in one video."
+    }
+  ],
+  "moves": [],
+  "id": "pinan-2",
+  "name": "Pinan Sono Ni",
+  "series": "Pinan",
+  "order": 120,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

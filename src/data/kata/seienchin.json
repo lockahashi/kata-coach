@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Seienchin (counted animation)",
+      "url": "https://www.youtube.com/watch?v=nC3eFAUMmaQ",
+      "organization": "Not checked yet",
+      "note": "Counted animation."
+    }
+  ],
+  "moves": [],
+  "id": "seienchin",
+  "name": "Seienchin",
+  "series": "Advanced kata",
+  "order": 280,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

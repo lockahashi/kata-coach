@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Gekisai Dai tutorial",
+      "url": "https://www.youtube.com/watch?v=3uHczjgRtOU",
+      "organization": "Not checked yet",
+      "note": "Timestamped tutorial; timestamps not yet entered."
+    }
+  ],
+  "moves": [],
+  "id": "gekisai-dai",
+  "name": "Gekisai Dai",
+  "series": "Advanced kata",
+  "order": 210,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Sanchin",
+      "url": "https://www.youtube.com/watch?v=Qx57vEJR6Q0",
+      "organization": "Not checked yet",
+      "note": ""
+    }
+  ],
+  "moves": [],
+  "id": "sanchin",
+  "name": "Sanchin",
+  "series": "Advanced kata",
+  "order": 200,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

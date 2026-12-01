@@ -1,0 +1,26 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Garyu",
+      "url": "https://www.youtube.com/watch?v=MQcT_h7hDBA",
+      "organization": "Not checked yet",
+      "note": ""
+    },
+    {
+      "title": "Garyu (animation)",
+      "url": "https://www.youtube.com/watch?v=MAneN4C4H7g",
+      "organization": "Not checked yet",
+      "note": "Animation."
+    }
+  ],
+  "moves": [],
+  "id": "garyu",
+  "name": "Garyu",
+  "series": "Advanced kata",
+  "order": 290,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

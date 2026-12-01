@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Yantsu",
+      "url": "https://www.youtube.com/watch?v=5k_dI-n9EJI",
+      "organization": "Not checked yet",
+      "note": ""
+    }
+  ],
+  "moves": [],
+  "id": "yantsu",
+  "name": "Yantsu",
+  "series": "Advanced kata",
+  "order": 230,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}

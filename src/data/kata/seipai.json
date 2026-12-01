@@ -1,0 +1,20 @@
+{
+  "status": "unverified",
+  "sources": [],
+  "variants": [],
+  "videos": [
+    {
+      "title": "Seipai",
+      "url": "https://www.youtube.com/watch?v=jKkkUlyIawY",
+      "organization": "Not checked yet",
+      "note": ""
+    }
+  ],
+  "moves": [],
+  "id": "seipai",
+  "name": "Seipai",
+  "series": "Advanced kata",
+  "order": 300,
+  "organizationVariant": "Not compiled yet",
+  "needsSource": true
+}
